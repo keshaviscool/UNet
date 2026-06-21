@@ -1,0 +1,13 @@
+dataset/train/*
+dataset/train_masks/*
+
+env
+
+models/*
+
+src/__pycache__
+
+Generative-Deep-Learning.pdf
+
+.DS_Store
+dataset/.DS_Store
